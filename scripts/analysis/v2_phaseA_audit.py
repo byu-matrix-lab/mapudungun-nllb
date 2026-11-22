@@ -1,4 +1,4 @@
-"""Phase A audit for the v2 correction (see notes/v2_brief.md).
+"""Phase A audit for the post-publication correction.
 
 1. Reconstruct the original test set from the surviving *_results.json files
    and check that every file agrees on src/ref (after stripping the @@

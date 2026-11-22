@@ -1,10 +1,27 @@
 # Bringing Mapudungun into the Modern MT Ecosystem
 
+[![tests](https://github.com/byu-matrix-lab/mapudungun-nllb/actions/workflows/tests.yml/badge.svg)](https://github.com/byu-matrix-lab/mapudungun-nllb/actions/workflows/tests.yml)
+
 Isaac M. Thompson · Brandon M.A. Rogers · Eric K. Ringger
 
 *Sixth Workshop on NLP for Indigenous Languages of the Americas (AmericasNLP 2026)*
 
 Code and model releases for bidirectional Mapudungun–Spanish (`arn↔es`) NLLB-200 fine-tuning under eight tokenization conditions.
+
+[Read the published paper](https://aclanthology.org/2026.americasnlp-6.16/)
+
+## Correction status
+
+The published paper reported that morphology-aware tokenization allowed a 600M
+model to compete with a 3.3B Standard BPE baseline. A post-publication audit
+found that the affected Standard BPE baseline had been trained without the
+required NLLB target-language tags. Restoring those tags removes the claimed
+tokenization advantage: morphology-aware tokenization does **not** reliably
+outperform Standard BPE in the corrected experiments.
+
+The tables below contain the corrected Standard BPE retrains where available.
+The correction manuscript is still in preparation and is not yet the version
+hosted by ACL Anthology.
 
 Morfessor-VC begins with Morfessor segmentation and greedily removes boundaries when adjacent morphemes form an existing NLLB SentencePiece vocabulary item. This reduces added segmentation boundaries while retaining the base model tokenizer.
 
@@ -56,7 +73,11 @@ Mean sentence level chrF++ from [`results/paper_stats.json`](results/paper_stats
 | UnigramLM | 38.20 | 41.05 | 42.30 |
 <!-- END GENERATED: results -->
 
-The arn→es Standard BPE values use the corrected retrains on the recovered original data. The paper’s other conditions use the original published runs. See the v2 paper for the correction methodology and full BLEU, COMET, uncertainty, and human evaluation results.
+The arn→es Standard BPE values use corrected retrains on the recovered original
+data. The paper's other conditions use the original published runs. The
+correction manuscript documents the language-tag diagnosis and the complete
+BLEU, COMET, uncertainty, and human-evaluation analyses; it will be linked here
+when publicly released.
 
 ## Setup
 
@@ -92,6 +113,11 @@ scripts/training/     NLLB fine-tuning
 5. Regenerate public numeric claims with `python scripts/analysis/render_readme.py`.
 
 Cluster paths in the Slurm files are examples and should be adapted to the local scheduler and storage layout.
+
+The lightweight CI job checks public-data integrity and scoring logic without
+downloading NLLB or private experimental archives. After installing the full
+project environment, run `pytest` for the model-loader, language-tag, and
+tokenization tests as well.
 
 ## Licensing
 

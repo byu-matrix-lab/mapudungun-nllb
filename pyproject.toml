@@ -23,3 +23,9 @@ dependencies = [
     "fasttext>=0.9.3",
     "optuna>=4.8.0",
 ]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
