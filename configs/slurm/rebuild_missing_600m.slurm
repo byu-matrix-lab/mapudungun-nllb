@@ -20,7 +20,7 @@
 
 set -euo pipefail
 
-PROJECT_DIR="/home/${USER}/projects/mapudungun/mapudungun-mt"
+PROJECT_DIR="/home/${USER}/projects/mapudungun/mapudungun-nllb"
 DATA_DIR="/nobackup/archive/usr/${USER}/mapudungun_rebuild/data-processed"
 OUTPUT_ROOT="/nobackup/archive/usr/${USER}/mapudungun_release_models"
 CONDITIONS=(morfessor_bpe morfessor_bpe unigram_lm unigram_lm)

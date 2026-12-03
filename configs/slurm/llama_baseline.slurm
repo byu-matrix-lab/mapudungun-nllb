@@ -37,7 +37,7 @@ export TRANSFORMERS_OFFLINE=1
 export HF_DATASETS_OFFLINE=1
 export HF_HUB_OFFLINE=1
 
-PROJECT_DIR="/home/$(whoami)/projects/mapudungun/mapudungun-mt"
+PROJECT_DIR="/home/$(whoami)/projects/mapudungun/mapudungun-nllb"
 DATA_DIR="/home/$(whoami)/nobackup/autodelete/mapudungun/data-processed"
 MODEL="${MODEL:-meta-llama/Llama-3.1-8B-Instruct}"
 OUTPUT_DIR="/home/$(whoami)/nobackup/autodelete/mapudungun/results/llm"

@@ -26,7 +26,7 @@ export TRANSFORMERS_OFFLINE=1
 export HF_DATASETS_OFFLINE=1
 export HF_HUB_OFFLINE=1
 
-PROJECT_DIR="/home/$(whoami)/projects/mapudungun/mapudungun-mt"
+PROJECT_DIR="/home/$(whoami)/projects/mapudungun/mapudungun-nllb"
 RESULTS_DIR="/home/$(whoami)/nobackup/autodelete/mapudungun/predictions"
 COMET_CKPT="/home/$(whoami)/groups/grp_ladle/nobackup/autodelete/comet_model/models--Unbabel--wmt22-comet-da/snapshots/2760a223ac957f30acfb18c8aa649b01cf1d75f2/checkpoints/model.ckpt"
 

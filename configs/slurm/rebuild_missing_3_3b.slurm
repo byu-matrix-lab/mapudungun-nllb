@@ -17,7 +17,7 @@
 
 set -euo pipefail
 
-PROJECT_DIR="/home/${USER}/projects/mapudungun/mapudungun-mt"
+PROJECT_DIR="/home/${USER}/projects/mapudungun/mapudungun-nllb"
 DATA_DIR="/nobackup/archive/usr/${USER}/mapudungun_rebuild/data-processed"
 OUTPUT_DIR="/nobackup/archive/usr/${USER}/mapudungun_release_models/nllb-200-3.3B-blocks-es-arn-unigram_lm"
 

@@ -32,7 +32,7 @@ export TRANSFORMERS_OFFLINE=1
 export HF_DATASETS_OFFLINE=1
 export HF_HUB_OFFLINE=1
 
-PROJECT_DIR="/home/$(whoami)/projects/mapudungun/mapudungun-mt"
+PROJECT_DIR="/home/$(whoami)/projects/mapudungun/mapudungun-nllb"
 V2_DIR="/nobackup/archive/usr/$(whoami)/mapudungun_v2"
 DATA_DIR="${DATA_DIR:-${V2_DIR}/data}"   # override: DATA_DIR=/nobackup/archive/usr/it238/mapudungun_rebuild/data-processed
 MODEL="${MODEL:?set MODEL}"
