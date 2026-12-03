@@ -5,5 +5,5 @@
 #SBATCH --mem=8G
 #SBATCH --cpus-per-task=2
 
-cd /home/it238/projects/mapudungun/mapudungun-mt
+cd /home/it238/projects/mapudungun/mapudungun-nllb
 uv run python scripts/eval/build_human_eval_tsv.py

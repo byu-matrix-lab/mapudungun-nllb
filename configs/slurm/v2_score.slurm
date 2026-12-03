@@ -7,5 +7,5 @@
 #SBATCH --mem=16G
 #SBATCH --output=logs/%x_%j.out
 set -euo pipefail
-cd /home/it238/projects/mapudungun/mapudungun-mt
+cd /home/it238/projects/mapudungun/mapudungun-nllb
 .venv/bin/python -u scripts/analysis/v2_score.py

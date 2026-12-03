@@ -1,6 +1,6 @@
 #!/bin/bash
 #SBATCH --job-name=demo-trans
-#SBATCH --output=/home/it238/projects/mapudungun/mapudungun-mt/logs/demo-trans_%j.out
+#SBATCH --output=/home/it238/projects/mapudungun/mapudungun-nllb/logs/demo-trans_%j.out
 #SBATCH --time=0:20:00
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
@@ -11,5 +11,5 @@
 
 export HF_HUB_OFFLINE=1
 
-cd /home/it238/projects/mapudungun/mapudungun-mt
+cd /home/it238/projects/mapudungun/mapudungun-nllb
 uv run python scripts/eval/demo_translations.py

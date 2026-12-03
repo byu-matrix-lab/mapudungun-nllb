@@ -15,5 +15,5 @@
 set -euo pipefail
 export OMP_NUM_THREADS=$SLURM_CPUS_PER_TASK TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 HF_HUB_OFFLINE=1
 export PYTHONPATH=/nobackup/archive/usr/it238/mapudungun_v2/comet_shim
-cd /home/it238/projects/mapudungun/mapudungun-mt
+cd /home/it238/projects/mapudungun/mapudungun-nllb
 .venv/bin/python -u scripts/analysis/v2_comet_full.py

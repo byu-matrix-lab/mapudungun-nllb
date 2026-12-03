@@ -13,7 +13,7 @@
 #SBATCH --output=logs/%x_%j.out
 set -euo pipefail
 export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
-cd /home/it238/projects/mapudungun/mapudungun-mt
+cd /home/it238/projects/mapudungun/mapudungun-nllb
 TEST=/nobackup/archive/usr/it238/mapudungun_v2/data/blocks/cleaned/test/cleaned
 OUT=/nobackup/archive/usr/it238/mapudungun_v2/predictions
 TOK="${TOK:-standard}"

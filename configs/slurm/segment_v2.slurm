@@ -8,7 +8,7 @@
 #SBATCH --mem=16G
 #SBATCH --output=logs/%x_%j.out
 set -euo pipefail
-cd /home/it238/projects/mapudungun/mapudungun-mt
+cd /home/it238/projects/mapudungun/mapudungun-nllb
 ROOT=/nobackup/archive/usr/it238/mapudungun_v2/data
 .venv/bin/python -u scripts/tokenization/segment_morfessor.py --data-root $ROOT --approaches blocks \
     --model-out /nobackup/archive/usr/it238/mapudungun_v2/morfessor_model.bin

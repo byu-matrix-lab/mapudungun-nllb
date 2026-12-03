@@ -25,7 +25,7 @@ TEST_SRC    = Path("/home/it238/nobackup/autodelete/mapudungun/data-processed/bl
 TEST_TGT    = Path("/home/it238/nobackup/autodelete/mapudungun/data-processed/blocks/cleaned/test/cleaned/tgt.txt")
 RESULTS_DIR = Path("/home/it238/nobackup/autodelete/mapudungun/predictions")
 BEST_MODEL  = "3.3B-blocks-arn-es-cascade_results.json"
-OUT_FILE    = Path("/home/it238/projects/mapudungun/mapudungun-mt/notes/codeswitching_analysis.txt")
+OUT_FILE    = Path("/home/it238/projects/mapudungun/mapudungun-nllb/notes/codeswitching_analysis.txt")
 
 
 def es_fraction(model, sentence: str) -> tuple[float, list[str]]:

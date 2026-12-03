@@ -19,7 +19,7 @@ from sacrebleu.metrics import CHRF
 
 PREDS_ROOT = Path("/home/it238/nobackup/autodelete/mapudungun/predictions")
 DATA_ROOT  = Path("/home/it238/nobackup/autodelete/mapudungun/data-processed")
-OUT_DIR    = Path("/home/it238/projects/mapudungun/mapudungun-mt/human_eval")
+OUT_DIR    = Path("/home/it238/projects/mapudungun/mapudungun-nllb/human_eval")
 
 RANDOM_SEED = 42
 N_SAMPLE       = 50

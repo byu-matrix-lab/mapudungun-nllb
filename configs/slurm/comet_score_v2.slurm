@@ -15,7 +15,7 @@
 set -euo pipefail
 export OMP_NUM_THREADS=$SLURM_CPUS_PER_TASK TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 HF_HUB_OFFLINE=1
 export PYTHONPATH=/nobackup/archive/usr/it238/mapudungun_v2/comet_shim
-cd /home/it238/projects/mapudungun/mapudungun-mt
+cd /home/it238/projects/mapudungun/mapudungun-nllb
 .venv/bin/python scripts/eval/comet_score.py \
     --results-dir /nobackup/archive/usr/it238/mapudungun_v2/predictions \
     --comet-model /home/it238/.cache/huggingface/hub/models--Unbabel--wmt22-comet-da/snapshots/2760a223ac957f30acfb18c8aa649b01cf1d75f2/checkpoints/model.ckpt \
