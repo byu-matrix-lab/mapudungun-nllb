@@ -126,11 +126,29 @@ Repository code is MIT licensed; see [`LICENSE`](LICENSE). Data under `data/clea
 ## Citation
 
 ```bibtex
-@inproceedings{thompson2026mapudungun,
-  title     = {Bringing {Mapudungun} into the Modern {MT} Ecosystem: Morphology-Aware Tokenization for {NLLB}-200 Fine-Tuning},
-  author    = {Thompson, Isaac M. and Rogers, Brandon M.A. and Ringger, Eric K.},
-  booktitle = {Proceedings of the Sixth Workshop on NLP for Indigenous Languages of the Americas (AmericasNLP 2026)},
-  year      = {2026}
+@inproceedings{thompson-etal-2026-bringing,
+    title = "Bringing {M}apudungun into the {M}odern {MT} Ecosystem: Morphology-Aware Tokenization for {NLLB}-200 Fine-Tuning",
+    author = "Thompson, Isaac M.  and
+      Rogers, Brandon M. A.  and
+      Ringger, Eric K.",
+    editor = "Mager, Manuel  and
+      Ebrahimi, Abteen  and
+      Bui, Minh Duc  and
+      Pugh, Robert  and
+      Oncevay, Arturo  and
+      Chiruzzo, Luis  and
+      Solano, Rolando Coto  and
+      Rijhwani, Shruti  and
+      von der Wense, Katharina",
+    booktitle = "Proceedings of the Sixth Workshop on {NLP} for Indigenous Languages of the {A}mericas ({A}mericas{NLP})",
+    month = jul,
+    year = "2026",
+    address = "San Diego, California, USA",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.americasnlp-6.16/",
+    doi = "10.18653/v1/2026.americasnlp-6.16",
+    pages = "173--185",
+    ISBN = "979-8-89176-415-6"
 }
 ```
 

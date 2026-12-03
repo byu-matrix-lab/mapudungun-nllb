@@ -1,0 +1,60 @@
+{
+  "current_rule": {
+    "merges_total": 2215,
+    "merges_via_prefix": 2009,
+    "merges_via_bare_only": 206,
+    "distinct_merged_units": 966,
+    "merged_tokens_single_piece": 2009,
+    "merged_tokens_multi_piece": 206,
+    "boundaries": 85167,
+    "presegment_fertility": 1.1296,
+    "nllb_pieces_per_word": 2.5422,
+    "lines_changed_vs_current": 0,
+    "top_multi_piece_units": [
+      ".?",
+      "?,",
+      "pino",
+      "kichi",
+      "chema",
+      "kañ",
+      "..?",
+      "puchi",
+      "elni",
+      "quita",
+      "chewa",
+      "lapi",
+      "'?",
+      "wenga",
+      "?..."
+    ]
+  },
+  "prefix_only_rule": {
+    "merges_total": 2019,
+    "merges_via_prefix": 2019,
+    "merges_via_bare_only": 0,
+    "distinct_merged_units": 848,
+    "merged_tokens_single_piece": 2019,
+    "merged_tokens_multi_piece": 0,
+    "boundaries": 85363,
+    "presegment_fertility": 1.1299,
+    "nllb_pieces_per_word": 2.5428,
+    "lines_changed_vs_current": 202,
+    "top_multi_piece_units": []
+  },
+  "morfessor_boundaries": 87382,
+  "n_train_lines": 55452,
+  "at_marker": {
+    "pieces_mixing_letters_and_at": 0,
+    "examples": [],
+    "mapu@@": [
+      "▁mapu",
+      "@",
+      "@"
+    ]
+  },
+  "issue2": {
+    "additional_special_before": 202,
+    "after": 1,
+    "decoded_label_skip_special": "hola"
+  }
+}
